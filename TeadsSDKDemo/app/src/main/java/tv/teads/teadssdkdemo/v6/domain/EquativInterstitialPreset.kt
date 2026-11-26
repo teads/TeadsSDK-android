@@ -8,7 +8,7 @@ enum class EquativInterstitialPreset(val displayName: String) {
 
     val placement: SASAdPlacement
         get() = when (this) {
-            TEADS -> SASAdPlacement(siteId = 787047L, pageId = 2231145L, formatId = 158215L)
+            TEADS -> SASAdPlacement(siteId = 385317L, pageId = 1331330L, formatId = 96445L)
             TEST -> SASAdPlacement.TestPlacement.TEST_PLACEMENT_INTERSTITIAL_HTML
         }
 }

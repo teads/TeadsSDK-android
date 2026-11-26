@@ -12,9 +12,9 @@ class EquativInterstitialPresetTest {
     fun `Teads preset uses the mediation placement`() {
         val placement = EquativInterstitialPreset.TEADS.placement
 
-        assertEquals(787047L, placement.siteId)
-        assertEquals(2231145L, placement.pageId)
-        assertEquals(158215L, placement.formatId)
+        assertEquals(385317L, placement.siteId)
+        assertEquals(1331330L, placement.pageId)
+        assertEquals(96445L, placement.formatId)
     }
 
     @Test
