@@ -24,7 +24,7 @@ repositories{
     }
 }
 dependencies {
-    implementation("tv.teads.sdk.android:sdk:6.2.3@aar") {
+    implementation("tv.teads.sdk.android:sdk:6.3.1@aar") {
         transitive = true
     }
 }
